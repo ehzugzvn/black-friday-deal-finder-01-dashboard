@@ -4,7 +4,7 @@
 // files: nothing it runs, styles or shows loads over the network, and each deal
 // links out to its store. The program hands it in: it copies app/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json,
-// the summary the judge reads (your screenshots, the first load's files and
+// the summary the scoring pass reads (your screenshots, the first load's files and
 // bytes, and your source), with the vendored make.fun library. Leave
 // vendor/makefun-frontend.ts as it is: the scorer requires dossier.json to be
 // byte for byte what its own copy writes.
