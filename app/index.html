@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealDash — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="A shopper's dashboard of real Black Friday 2026 deals: 30 deals checked live on 27 Nov 2026, each with sale price, usual price, discount and an honest verdict.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c22727'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='bold'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <div>
+        <h1>DealDash</h1>
+        <p>Black Friday 2026 · checked live today</p>
+      </div>
+    </div>
+    <div class="top-stats" id="topStats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-label="Best deals">
+    <div class="hero-head">
+      <h2>Best deals right now</h2>
+      <p>Biggest verified savings, checked <span id="checkedWhen"></span>. Prices can move — check at the store before you buy.</p>
+    </div>
+    <div class="hero-strip" id="heroStrip"></div>
+  </section>
+
+  <section class="cats" aria-label="Browse by category">
+    <h2 class="section-title">Shop by category</h2>
+    <div class="cat-tiles" id="catTiles"></div>
+  </section>
+
+  <section class="finder" aria-label="Find a deal">
+    <div class="toolbar">
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="q" type="search" placeholder="Search deals — try “airpods”, “tv”, “vacuum”…" autocomplete="off">
+      </label>
+      <label>Category
+        <select id="fCat"></select>
+      </label>
+      <label>Store
+        <select id="fStore"></select>
+      </label>
+      <label>Min. discount
+        <select id="fMin">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+          <option value="60">60% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="fSort">
+          <option value="discount">Biggest discount</option>
+          <option value="savings">Biggest saving ($)</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </label>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+    <p class="result-line" id="resultLine" role="status"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="emptyMsg" hidden>No deals match that search. Try a different word, or reset the filters.</p>
+  </section>
+
+  <section class="method" aria-label="How deals are checked">
+    <h2 class="section-title">How every deal is checked</h2>
+    <ol>
+      <li><strong>Read at the store.</strong> Each price was read on 27 Nov 2026 at the named store, or in a deals source naming that store — never guessed.</li>
+      <li><strong>Discounts add up.</strong> The % off on every card is computed from its sale and usual prices, so it always matches.</li>
+      <li><strong>Honest verdicts.</strong> <span class="chip chip-new">NEW LOW</span> means the lowest price ever seen, verified against a tracker or the source's own history. <span class="chip chip-strong">STRONG</span> means clearly below the recent usual price. <span class="chip chip-routine">ROUTINE</span> means a small cut — buy only if you wanted it anyway.</li>
+      <li><strong>Act fast, verify first.</strong> Prices move all day on Black Friday. Tap “View at store” and confirm the price at checkout.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>DealDash · Black Friday 2026 deal finder. All prices checked <span id="checkedWhen2"></span>. Store links go to the store's own listing for each product.</p>
+    <p class="foot-note">DealDash is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Target, or any brand named here.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
